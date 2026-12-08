@@ -1,6 +1,6 @@
 # 👋 Hola, soy Freddy Ayon  
 
-💻 **Software Developer** | React ⚛️ | Java ☕ | Firebase 🔥  
+💻 **Staff Software Engineer** | React ⚛️ | Java ☕ | Firebase 🔥  
 🌎 Desde Ecuador, construyendo proyectos que mezclan creatividad + tecnología.  
 ⚡ Apasionado por el aprendizaje continuo, la automatización y el desarrollo de apps útiles.  
 
